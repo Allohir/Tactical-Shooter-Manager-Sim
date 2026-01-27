@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d46dfeb3d52987249ba40706f9242586, type: 3}
+  m_Name: Tactics_Test_Attack
+  m_EditorClassIdentifier: Assembly-CSharp::TacticDefinition
+  strategyProfile: {fileID: 11400000, guid: f7bc4e65b051f0447b5d57ba79fa8ecb, type: 2}
+  buyPolicyFallback:
+    fullMinAffordablePlayers: 4
+    forceMinAffordablePlayers: 3
+    fullMinCredits: 3900
+    forceMinCredits: 2200
+    saveMaxSpend: 0
+    forceMaxSpend: 2100
+    fullMaxSpend: 3900
+    reserveCredits: 0
+    defaultCall: 0
+  buyPolicy:
+    fullMinAffordablePlayers: 4
+    forceMinAffordablePlayers: 3
+    fullMinCredits: 3900
+    forceMinCredits: 2200
+    saveMaxSpend: 0
+    forceMaxSpend: 2100
+    fullMaxSpend: 3900
+    reserveCredits: 0
+    defaultCall: 0
+  schemaVersion: 1
+  map: {fileID: 11400000, guid: 00efefbc8b8e5c542b6e9768dd3fe69b, type: 2}
+  side: 0
+  targetSiteId: A
+  tacticName: New Tactic
+  description: 
+  slots:
+  - label: Slot0
+    startPosN: {x: 0.09673748, y: 0.7483166}
+    basePathN:
+    - {x: 0.40965995, y: 0.7010609}
+    - {x: 0.6558992, y: 0.65786093}
+    - {x: 0.8114189, y: 0.5628212}
+    - {x: 0.8474186, y: 0.4101817}
+    - {x: 0.7595789, y: 0.290662}
+    - {x: 0.58245945, y: 0.2589821}
+    - {x: 0.48581237, y: 0.25796372}
+    - {x: 0.45828065, y: 0.2668337}
+    - {x: 0.43944862, y: 0.28416356}
+    - {x: 0.4173435, y: 0.3050502}
+    - {x: 0.39859533, y: 0.3149172}
+  - label: Slot1
+    startPosN: {x: 0.12637767, y: 0.7080614}
+    basePathN:
+    - {x: 0.23542051, y: 0.75434077}
+    - {x: 0.45141992, y: 0.7385006}
+    - {x: 0.6342993, y: 0.69962084}
+    - {x: 0.7768589, y: 0.5901812}
+    - {x: 0.8186188, y: 0.45194158}
+    - {x: 0.6760591, y: 0.31370193}
+    - {x: 0.49749976, y: 0.2561021}
+    - {x: 0.47535926, y: 0.29229873}
+    - {x: 0.39580727, y: 0.3094314}
+  - label: Slot2
+    startPosN: {x: 0.091171265, y: 0.7080616}
+    basePathN:
+    - {x: 0.36934012, y: 0.7140207}
+    - {x: 0.52773964, y: 0.7140207}
+    - {x: 0.7422989, y: 0.73994064}
+    - {x: 0.87765867, y: 0.5801012}
+    - {x: 0.8906185, y: 0.4101817}
+    - {x: 0.6803791, y: 0.279142}
+    - {x: 0.39526004, y: 0.29210204}
+    - {x: 0.30117428, y: 0.35486844}
+  - label: Slot3
+    startPosN: {x: 0.17138901, y: 0.6717064}
+    basePathN:
+    - {x: 0.26134053, y: 0.6938608}
+    - {x: 0.45141992, y: 0.7053808}
+    - {x: 0.6026195, y: 0.66650087}
+    - {x: 0.74085903, y: 0.5858612}
+    - {x: 0.773979, y: 0.4778615}
+    - {x: 0.758139, y: 0.38858175}
+    - {x: 0.56085956, y: 0.2705021}
+    - {x: 0.3909401, y: 0.24746208}
+    - {x: 0.29710168, y: 0.34265062}
+  - label: Slot4
+    startPosN: {x: 0.076172926, y: 0.6370823}
+    basePathN:
+    - {x: 0.1951007, y: 0.6909809}
+    - {x: 0.37798005, y: 0.7385006}
+    - {x: 0.6198994, y: 0.66938096}
+    - {x: 0.7941389, y: 0.5714612}
+    - {x: 0.7941389, y: 0.43610162}
+    - {x: 0.75237906, y: 0.31370193}
+    - {x: 0.4845397, y: 0.279142}
+    - {x: 0.36358014, y: 0.293542}
+    - {x: 0.30219242, y: 0.35028678}
+  timeline:
+  - timeRemaining: 55
+    type: 1
+    slotIndex: 0
+    pathN: []
+  - timeRemaining: 52
+    type: 0
+    slotIndex: 0
+    pathN:
+    - {x: 0.40965995, y: 0.7010609}
+    - {x: 0.6558992, y: 0.65786093}
+    - {x: 0.8114189, y: 0.5628212}
+    - {x: 0.8474186, y: 0.4101817}
+    - {x: 0.7595789, y: 0.290662}
+    - {x: 0.58245945, y: 0.2589821}
+    - {x: 0.48581237, y: 0.25796372}
+    - {x: 0.4080411, y: 0.28035972}
+    - {x: 0.35893646, y: 0.266773}
+    - {x: 0.37805355, y: 0.33983147}
+    - {x: 0.3155068, y: 0.34486777}

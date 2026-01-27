@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 93d280f9f4af2944b9fd88e5f948e4b4, type: 3}
+  m_Name: Map_Prototype_1
+  m_EditorClassIdentifier: Assembly-CSharp::MapDefinition
+  mapId: map_001
+  mapSprite: {fileID: -7938766451970158311, guid: aee627b568e6795419f6c273444147f4, type: 3}
+  worldBounds:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 30
+    height: 20
+  sites:
+  - id: A
+    positionN: {x: 0.4, y: 0.3}

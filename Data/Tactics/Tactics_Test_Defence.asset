@@ -1,0 +1,81 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d46dfeb3d52987249ba40706f9242586, type: 3}
+  m_Name: Tactics_Test_Defence
+  m_EditorClassIdentifier: Assembly-CSharp::TacticDefinition
+  strategyProfile: {fileID: 11400000, guid: f7bc4e65b051f0447b5d57ba79fa8ecb, type: 2}
+  buyPolicyFallback:
+    fullMinAffordablePlayers: 4
+    forceMinAffordablePlayers: 3
+    fullMinCredits: 3900
+    forceMinCredits: 2200
+    saveMaxSpend: 0
+    forceMaxSpend: 2100
+    fullMaxSpend: 3900
+    reserveCredits: 0
+    defaultCall: 0
+  buyPolicy:
+    fullMinAffordablePlayers: 4
+    forceMinAffordablePlayers: 3
+    fullMinCredits: 3900
+    forceMinCredits: 2200
+    saveMaxSpend: 0
+    forceMaxSpend: 2100
+    fullMaxSpend: 3900
+    reserveCredits: 0
+    defaultCall: 0
+  schemaVersion: 1
+  map: {fileID: 11400000, guid: 00efefbc8b8e5c542b6e9768dd3fe69b, type: 2}
+  side: 1
+  targetSiteId: A
+  tacticName: New Tactic
+  description: 
+  slots:
+  - label: Slot0
+    startPosN: {x: 0.072883956, y: 0.19745024}
+    basePathN:
+    - {x: 0.20121537, y: 0.26470193}
+    - {x: 0.2879036, y: 0.3079416}
+    - {x: 0.13804024, y: 0.3423356}
+  - label: Slot1
+    startPosN: {x: 0.16415958, y: 0.23615932}
+    basePathN:
+    - {x: 0.28438044, y: 0.26762182}
+    - {x: 0.3972373, y: 0.19562194}
+    - {x: 0.30219242, y: 0.3395962}
+  - label: Slot2
+    startPosN: {x: 0.050399877, y: 0.2015994}
+    basePathN:
+    - {x: 0.18214074, y: 0.24026184}
+    - {x: 0.2944604, y: 0.22298193}
+    - {x: 0.30219242, y: 0.33501452}
+  - label: Slot3
+    startPosN: {x: 0.12527962, y: 0.17999944}
+    basePathN:
+    - {x: 0.15622082, y: 0.28058177}
+    - {x: 0.3175002, y: 0.34250155}
+  - label: Slot4
+    startPosN: {x: 0.19439945, y: 0.29951906}
+    basePathN:
+    - {x: 0.23830052, y: 0.26906174}
+    - {x: 0.3736601, y: 0.2589818}
+    - {x: 0.31033763, y: 0.35181406}
+  timeline:
+  - timeRemaining: 55
+    type: 0
+    slotIndex: 1
+    pathN:
+    - {x: 0.20121537, y: 0.26470193}
+    - {x: 0.28880638, y: 0.30929574}
+    - {x: 0.25399262, y: 0.20310207}
+    - {x: 0.20770727, y: 0.16861224}
+    - {x: 0.3386129, y: 0.34872028}
